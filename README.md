@@ -90,21 +90,6 @@ I'm a Full Stack Developer with 6 months of internship experience and 4 months o
 
 ---
 
-## 📚 Currently Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,postgres,githubactions" />
-</p>
-
-- Data Structures and Algorithms using Java
-- Database Management Systems
-- PostgreSQL
-- System Design and Software Architecture
-- Git and CI/CD Pipelines
-- LLM Integration and AI Application Development
-
----
-
 ## 🏆 Certifications
 
 - Microsoft Certified: Azure Fundamentals
