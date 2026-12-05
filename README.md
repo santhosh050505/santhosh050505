@@ -1,58 +1,53 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10243A,55:164E63,100:0F766E&amp;height=190&amp;section=header&amp;text=Santhosh%20K&amp;fontAlign=50&amp;fontAlignY=36&amp;fontSize=56&amp;fontColor=FFFFFF&amp;desc=Full-stack%20developer%20%20%2F%20%20Palani%2C%20Tamil%20Nadu&amp;descAlignY=59&amp;descSize=18" alt="Santhosh K — Full-stack developer from Palani, Tamil Nadu" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-assets/studio-poster.png">
+  <img src="./profile-assets/studio-loop.gif" width="100%" alt="Santhosh K, full-stack developer from Palani, Tamil Nadu. React, Node.js, and PostgreSQL.">
+</picture>
 
-<p align="center">
-  <a href="https://santhoshk-portfolio-195.vercel.app/"><img src="https://img.shields.io/badge/View_my_portfolio-0F766E?style=for-the-badge" alt="View my portfolio" /></a>
+<p>
+  <a href="https://santhoshk-portfolio-195.vercel.app/"><img src="./profile-assets/portfolio.png" width="146" alt="Visit my portfolio"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/santhosh-k-52949525a/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-164E63?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/santhosh-k-52949525a/"><img src="./profile-assets/linkedin.png" width="146" alt="Connect on LinkedIn"></a>
 </p>
 
-## Hi, I'm Santhosh 👋
+## Hi, I’m Santhosh.
 
-Two cardboard manufacturers I worked with needed to answer the same question: **How much will this box cost to produce?** I worked with their production teams to understand the calculations and build tools they could use to size a box, save an estimate, and share a report with a customer.
+**“How much will this box cost to make?”** Two cardboard manufacturers asked me to help their teams answer that question. We worked through how they calculate box dimensions and production costs, then built tools to save estimates and share reports with customers.
 
-I build full-stack web applications with **React, Node.js, Express, and PostgreSQL**. I'm based in Palani, Tamil Nadu, and I'm open to junior full-stack developer and software engineer roles.
+I’m a full-stack developer from **Palani, Tamil Nadu**. I work with **React, Node.js, Express, and PostgreSQL**, and I’m open to junior developer and software engineering roles.
 
-## Projects
+## Selected projects
 
-### InsightTrace AI
+<img width="100%" src="./profile-assets/insighttrace.png" alt="InsightTrace AI — e-commerce revenue investigation, in development">
 
-<img src="https://img.shields.io/badge/In_development-0F766E?style=flat-square" alt="In development" /> &nbsp; **E-commerce revenue investigation**
+**Why did revenue fall, and what were customers saying at the time?** I’m building InsightTrace AI so a business owner can ask that question in plain English. SQL calculates the revenue change. The app retrieves relevant customer feedback and links each finding to the records behind it, so the owner can check the explanation.
 
-*Why did revenue drop, and what were customers reporting at the time?* InsightTrace calculates revenue in SQL and retrieves relevant customer feedback. Each report points back to the payment records and comments behind its findings, so the person reading it can check the evidence.
+`React` · `Node.js` · `PostgreSQL` · `LLM integration` · `RAG`
 
-`React` · `Node.js` · `Express` · `PostgreSQL` · `LLM integration` · `RAG`
+<img width="100%" src="./profile-assets/hookrelay.png" alt="HookRelay — webhook delivery and monitoring, planned">
 
-### HookRelay
-
-<img src="https://img.shields.io/badge/Planned-164E63?style=flat-square" alt="Planned" /> &nbsp; **Webhook delivery and monitoring**
-
-*What happens when the service receiving a webhook goes offline?* My design saves each incoming event in PostgreSQL before confirming receipt. A background worker will retry failed deliveries, and a React dashboard will let developers inspect each attempt and retry it manually.
+**What happens to a webhook when the receiving service goes offline?** My next project, HookRelay, will save incoming events in PostgreSQL before acknowledging them. A background worker will retry failed deliveries, and developers will be able to inspect each attempt and retry it from a React dashboard.
 
 `React` · `Node.js` · `Express` · `PostgreSQL` · `Webhooks`
 
 ## Experience
 
-**Freelance Software Developer** · Jul–Oct 2026
+**Freelance Software Developer** &nbsp; · &nbsp; *Jul–Oct 2026*
 
-- Helped deliver three client applications: two production costing tools for cardboard manufacturers and a battery inventory management app.
-- Built React interfaces and REST APIs across all three applications using JavaScript, Node.js, Express, and PostgreSQL.
+Built frontend features and REST APIs for three client applications: two production costing tools for cardboard manufacturers and a battery inventory management app. I worked directly with clients and used the same JavaScript stack across all three projects.
 
-**Trainee Engineer, Full-Stack Development Intern** · Vectarc Private Limited · Jan–Jun 2026 · Remote
+**Trainee Engineer, Full-Stack Development Intern** &nbsp; · &nbsp; *Jan–Jun 2026*  
+Vectarc Private Limited · Remote
 
-- Helped build a thermal engineering web app that performs refrigeration calculations and displays the results.
-- Worked on the company website and integrated an AI chatbot that answers visitors’ questions about its services.
-- Joined client discussions to clarify requirements and agree on how features should work.
+Helped build a thermal engineering web app for refrigeration calculations. I also worked on the company website, integrated an AI chatbot to answer visitors’ questions about its services, and joined client discussions to clarify how features should work.
 
-## Tools I work with
+## My toolkit
 
-| Area | Technologies |
+| Area | Tools I use |
 | :--- | :--- |
-| Frontend | JavaScript, React, HTML, CSS |
-| Backend & data | Node.js, Express, REST APIs, SQL, PostgreSQL, Supabase, Neon |
-| AI integration | LLM integration, retrieval-augmented generation (RAG), tool calling, Ollama |
-| Development & deployment | Git, GitHub Actions, Postman, Vercel, Render |
+| **Frontend** | JavaScript, React, HTML, CSS |
+| **Backend & data** | Node.js, Express, REST APIs, SQL, PostgreSQL, Supabase, Neon |
+| **AI integration** | Retrieval-augmented generation (RAG), tool calling, Ollama |
+| **Development & deployment** | Git, GitHub Actions, Postman, Vercel, Render |
 
 ## Education & certifications
 
@@ -63,4 +58,4 @@ I build full-stack web applications with **React, Node.js, Express, and PostgreS
 
 ---
 
-If you're hiring a junior developer or want to talk about one of these projects, [connect with me on LinkedIn](https://www.linkedin.com/in/santhosh-k-52949525a/).
+If you’re hiring a junior developer or would like to talk about one of my projects, [reach me on LinkedIn ↗](https://www.linkedin.com/in/santhosh-k-52949525a/).
