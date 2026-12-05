@@ -1,117 +1,66 @@
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152B,100:145C9E&height=220&section=header&text=Santhosh%20K&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=60&descSize=22" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+Web+Applications;Exploring+AI-Powered+Solutions;Building.+Learning.+Solving." alt="Typing SVG" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/santhosh-k-52949525a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Full Stack Developer with 6 months of internship experience and 4 months of freelance experience in software development.
-
-- 💻 Passionate about building functional and user-focused web applications.
-- ⚙️ Interested in frontend development, backend engineering and REST APIs.
-- 🤖 Exploring AI-powered applications and workflow automation.
-- 📚 Strengthening my software engineering fundamentals.
-- 🎯 Open to software development and full-stack engineering opportunities.
-
----
-
-## 💼 Professional Experience
-
-| Role | Organization | Experience |
-| :--- | :--- | :--- |
-| Software Development & Testing Intern | Vectarc Private Limited | 6 Months |
-| Freelance Software Developer | Self-employed | 4 Months |
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,html,css" />
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10243A,55:164E63,100:0F766E&amp;height=190&amp;section=header&amp;text=Santhosh%20K&amp;fontAlign=50&amp;fontAlignY=36&amp;fontSize=56&amp;fontColor=FFFFFF&amp;desc=Full-stack%20developer%20%20%2F%20%20Palani%2C%20Tamil%20Nadu&amp;descAlignY=59&amp;descSize=18" alt="Santhosh K — Full-stack developer from Palani, Tamil Nadu" />
 </p>
 
-### Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-  <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge&logo=fastapi&logoColor=white" />
+<p align="center">
+  <a href="https://santhoshk-portfolio-195.vercel.app/"><img src="https://img.shields.io/badge/View_my_portfolio-0F766E?style=for-the-badge" alt="View my portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-k-52949525a/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-164E63?style=for-the-badge" alt="Connect on LinkedIn" /></a>
 </p>
 
-### Database
+## Hi, I'm Santhosh 👋
 
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+Two cardboard manufacturers I worked with needed to answer the same question: **How much will this box cost to produce?** I worked with their production teams to understand the calculations and build tools they could use to size a box, save an estimate, and share a report with a customer.
 
-### Developer Tools
+I build full-stack web applications with **React, Node.js, Express, and PostgreSQL**. I'm based in Palani, Tamil Nadu, and I'm open to junior full-stack developer and software engineer roles.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+## Projects
 
----
+### InsightTrace AI
 
-## 🚀 Project Experience
+<img src="https://img.shields.io/badge/In_development-0F766E?style=flat-square" alt="In development" /> &nbsp; **E-commerce revenue investigation**
 
-### 📦 Corrugated Box Manufacturing Application
+*Why did revenue drop, and what were customers reporting at the time?* InsightTrace calculates revenue in SQL and retrieves relevant customer feedback. Each report points back to the payment records and comments behind its findings, so the person reading it can check the evidence.
 
-- Frontend development
-- Responsive user interfaces
-- Business-oriented web application
+`React` · `Node.js` · `Express` · `PostgreSQL` · `LLM integration` · `RAG`
 
-### 🔋 Battery Inventory Management Application
+### HookRelay
 
-- End-to-end application development
-- Inventory management functionality
-- Frontend and backend integration
+<img src="https://img.shields.io/badge/Planned-164E63?style=flat-square" alt="Planned" /> &nbsp; **Webhook delivery and monitoring**
 
----
+*What happens when the service receiving a webhook goes offline?* My design saves each incoming event in PostgreSQL before confirming receipt. A background worker will retry failed deliveries, and a React dashboard will let developers inspect each attempt and retry it manually.
 
-## 🔭 Upcoming Projects
+`React` · `Node.js` · `Express` · `PostgreSQL` · `Webhooks`
 
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **SignalDesk AI** | AI-powered customer feedback intelligence platform | Planned |
-| **RepoAtlas AI** | AI-powered codebase intelligence platform | Planned |
+## Experience
 
----
+**Freelance Software Developer** · Jul–Oct 2026
 
-## 🏆 Certifications
+- Helped deliver three client applications: two production costing tools for cardboard manufacturers and a battery inventory management app.
+- Built React interfaces and REST APIs across all three applications using JavaScript, Node.js, Express, and PostgreSQL.
+
+**Trainee Engineer, Full-Stack Development Intern** · Vectarc Private Limited · Jan–Jun 2026 · Remote
+
+- Helped build a thermal engineering web app that performs refrigeration calculations and displays the results.
+- Worked on the company website and integrated an AI chatbot that answers visitors’ questions about its services.
+- Joined client discussions to clarify requirements and agree on how features should work.
+
+## Tools I work with
+
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | JavaScript, React, HTML, CSS |
+| Backend & data | Node.js, Express, REST APIs, SQL, PostgreSQL, Supabase, Neon |
+| AI integration | LLM integration, retrieval-augmented generation (RAG), tool calling, Ollama |
+| Development & deployment | Git, GitHub Actions, Postman, Vercel, Render |
+
+## Education & certifications
+
+**B.Tech in Information Technology** · M. Kumarasamy College of Engineering · 2022–2026
 
 - Microsoft Certified: Azure Fundamentals
+- HackerRank SQL (Intermediate)
 
 ---
 
-## 🤝 Let's Connect
-
-I'm interested in collaborating on meaningful software development projects, learning new technologies and solving real-world problems.
-
-<a href="https://www.linkedin.com/in/santhosh-k-52949525a/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
----
-
-<div align="center">
-
-### Building. Learning. Solving.
-
-<i>Learning every day. Building with purpose.</i>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07152B,100:145C9E&height=110&section=footer" />
-
-</div>
+If you're hiring a junior developer or want to talk about one of these projects, [connect with me on LinkedIn](https://www.linkedin.com/in/santhosh-k-52949525a/).
